@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CvSite.Api", "CvSite.Api\CvSite.Api.csproj", "{FE8272EF-FC98-4F94-A99C-17C8CCDAAE25}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cvsite.Services", "Cvsite.Services\Cvsite.Services.csproj", "{2A883142-1140-4BD1-A951-5D392A8E594D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE8272EF-FC98-4F94-A99C-17C8CCDAAE25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE8272EF-FC98-4F94-A99C-17C8CCDAAE25}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE8272EF-FC98-4F94-A99C-17C8CCDAAE25}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE8272EF-FC98-4F94-A99C-17C8CCDAAE25}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2A883142-1140-4BD1-A951-5D392A8E594D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A883142-1140-4BD1-A951-5D392A8E594D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A883142-1140-4BD1-A951-5D392A8E594D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A883142-1140-4BD1-A951-5D392A8E594D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5487FC69-9D0F-438B-907E-FABDF619460E}
+	EndGlobalSection
+EndGlobal
