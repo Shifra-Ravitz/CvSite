@@ -10,5 +10,6 @@ namespace Cvsite.Services.Interfaces
             string? name = null,
             string? language = null,
             string? username = null);
+        Task<bool> HasNewActivity(DateTimeOffset since);
     }
 }

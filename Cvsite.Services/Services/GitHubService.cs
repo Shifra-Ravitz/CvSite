@@ -137,5 +137,12 @@ namespace Cvsite.Services.Services
                 })
                 .ToList();
         }
+        public async Task<bool> HasNewActivity(DateTimeOffset since)
+        {
+            var events = await _client.Activity.Events
+                .GetAllUserPerformed(_username);
+
+            return events.Any(e => e.CreatedAt > since);
+        }
     }
 }

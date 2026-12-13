@@ -6,7 +6,10 @@ using System.Threading.Tasks;
 
 namespace Cvsite.Services.Models
 {
-    internal class PortfolioCacheEntry
+    public class PortfolioCacheEntry
     {
+        public List<PortfolioRepository> Portfolio { get; set; } = new();
+
+        public DateTimeOffset LastFetchedAt { get; set; }
     }
 }
